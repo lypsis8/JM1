@@ -1,0 +1,16 @@
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\publish\win-x86\boutiq.exe
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\publish\win-x86\boutiq.dll
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\publish\win-x86\boutiq.deps.json
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\publish\win-x86\boutiq.runtimeconfig.json
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\publish\win-x86\boutiq.dll.config
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\publish\win-x86\boutiq.pdb
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\publish\win-x86\Microsoft.Windows.SDK.NET.dll
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\publish\win-x86\WinRT.Runtime.dll
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\publish\win-x86\BouncyCastle.Cryptography.dll
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\publish\win-x86\Google.Protobuf.dll
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\publish\win-x86\itextsharp.dll
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\publish\win-x86\K4os.Compression.LZ4.dll
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\publish\win-x86\K4os.Compression.LZ4.Streams.dll
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\publish\win-x86\K4os.Hash.xxHash.dll
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\publish\win-x86\MySql.Data.dll
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\publish\win-x86\ZstdSharp.dll

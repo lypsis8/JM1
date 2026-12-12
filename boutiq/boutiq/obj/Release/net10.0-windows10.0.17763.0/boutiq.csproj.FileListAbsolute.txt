@@ -1,0 +1,40 @@
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\boutiq.exe
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\boutiq.dll.config
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\boutiq.deps.json
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\boutiq.runtimeconfig.json
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\boutiq.dll
+C:\Users\cuica\OneDrive\Desktop\EMPRESA\Release\net10.0-windows10.0.17763.0\boutiq.pdb
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.csproj.AssemblyReference.cache
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.ADMINISTRADOR.resources
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.Form1.resources
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.LOGIN.resources
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.lblNota.resources
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.PRODUCTOS.resources
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.Properties.Resources.resources
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.csproj.GenerateResource.cache
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.AssemblyInfoInputs.cache
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.AssemblyInfo.cs
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.csproj.CoreCompileInputs.cache
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.csproj.Up2Date
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.dll
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.pdb
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.genruntimeconfig.cache
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.csproj.AssemblyReference.cache
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.ADMINISTRADOR.resources
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.Form1.resources
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.LOGIN.resources
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.lblNota.resources
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.PRODUCTOS.resources
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.Properties.Resources.resources
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.csproj.GenerateResource.cache
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.AssemblyInfoInputs.cache
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.AssemblyInfo.cs
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.csproj.CoreCompileInputs.cache
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.csproj.Up2Date
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.dll
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.pdb
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.genruntimeconfig.cache
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.salon.resources
+C:\Users\cuica\Documents\RESPALDOS\JUAN MORALES\elrayo\boutiq\boutiq\obj\Release\net10.0-windows10.0.17763.0\boutiq.Form2.resources

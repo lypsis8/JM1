@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="boutiq/boutiq.csproj" />
+  <Project Path="DULCERIA EL RAYO/DULCERIA EL RAYO.vdproj" Type="Installer">
+    <Build />
+  </Project>
+</Solution>

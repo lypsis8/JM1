@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>boutiq</id>
+    <version>1.0.0</version>
+    <authors>boutiq</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net10.0-windows7.0">
+        <dependency id="MySql.Data" version="9.7.0" exclude="Build,Analyzers" />
+        <dependency id="iTextSharp" version="5.5.13.5" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+    <frameworkReferences>
+      <group targetFramework="net10.0-windows7.0">
+        <frameworkReference name="Microsoft.WindowsDesktop.App.WindowsForms" />
+      </group>
+    </frameworkReferences>
+    <contentFiles>
+      <files include="any/net10.0-windows7.0/ELRAYOLOGO.ico" buildAction="Content" />
+    </contentFiles>
+  </metadata>
+  <files>
+    <file src="C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\bin\Debug\net10.0-windows\boutiq.runtimeconfig.json" target="lib\net10.0-windows7.0\boutiq.runtimeconfig.json" />
+    <file src="C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\bin\Debug\net10.0-windows\boutiq.dll" target="lib\net10.0-windows7.0\boutiq.dll" />
+    <file src="C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\ELRAYOLOGO.ico" target="content\ELRAYOLOGO.ico" />
+    <file src="C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\ELRAYOLOGO.ico" target="contentFiles\any\net10.0-windows7.0\ELRAYOLOGO.ico" />
+  </files>
+</package>

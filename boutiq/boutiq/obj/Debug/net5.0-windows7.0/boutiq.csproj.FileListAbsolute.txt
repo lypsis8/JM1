@@ -1,0 +1,12 @@
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Debug\net5.0-windows7.0\boutiq.csproj.AssemblyReference.cache
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Debug\net5.0-windows7.0\boutiq.ADMINISTRADOR.resources
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Debug\net5.0-windows7.0\boutiq.Form1.resources
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Debug\net5.0-windows7.0\boutiq.LOGIN.resources
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Debug\net5.0-windows7.0\boutiq.lblNota.resources
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Debug\net5.0-windows7.0\boutiq.PRODUCTOS.resources
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Debug\net5.0-windows7.0\boutiq.Properties.Resources.resources
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Debug\net5.0-windows7.0\boutiq.csproj.GenerateResource.cache
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Debug\net5.0-windows7.0\boutiq.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Debug\net5.0-windows7.0\boutiq.AssemblyInfoInputs.cache
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Debug\net5.0-windows7.0\boutiq.AssemblyInfo.cs
+C:\Users\cuica\source\repos\elrayo\boutiq\boutiq\obj\Debug\net5.0-windows7.0\boutiq.csproj.CoreCompileInputs.cache
